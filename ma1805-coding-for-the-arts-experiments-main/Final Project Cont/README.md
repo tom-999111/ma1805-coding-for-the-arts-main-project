@@ -1,5 +1,6 @@
 README - Project Overview
 
+What Went Wrong, What I Have Completed:
 During my project I decided I want to display how through natural beauty occurence and symbolism that nothing lasts foever, in this instance the beauty of petals dying and decaying. 
 
 Overtime I had to rotate every petal individually, which took it's time creating a full, presentable and identifiable look of a flower. I did enjoy this as I knew it would be very satisfactory when I had completed this, and it really was.
@@ -14,23 +15,28 @@ Therefore, I believe my project represents all of these aspects of religion and 
 
 From a technical point of view I have used two shape commands and multiple petals to show the individual rather than bulk presentation, of the rotation that was necessary for the project. Thus, reflecting my time and effort put into the different aspects I wanted to execute.
 
-My Inspiration, Issues I Encountered: Functionality
+I believe that my project is very functional and isn't too complicated for the user which no one ever wants when they are using or have bought an interactive project for themselves. It isn't too basic that it is boring, but it is in my opinion less is more within the concept of my nature-tech.
 
-I chose inspiration from when I visited the Saatchi Gallery in _, this is because it was a specialist exhibition based on all types of flower artwork, which I want to produce within my artwork for petal fall. This helped me clarify to you how I wanted it to look similarly otherwise it would be based off of my own look which it is mainly anyway. 
+My Inspiration, Issues I Encountered:
 
-For Stardew Valley I followed the nature biome of the nature tech theme that I am following to display natural earth elements I want to include to make it less abstract but have a nice balance from the uniqueness and realism.
+I chose inspiration from when I visited the Saatchi Gallery in May 2025, this is because it was a specialist exhibition based on all types of flower artwork, which I want to produce within my artwork for petal fall. This helped me clarify to you how I wanted it to look similarly otherwise it would be based off of my own look which it is mainly anyway. 
 
-My own experience of what flowers sound like the flow and peaceful energy
+For Stardew Valley I followed the nature biome of the nature tech theme, that I am following to display natural earth elements I want to include, to make it less abstract but have a nice balance from the uniqueness and realism.
 
-My objective as outline in my presentation for the project was creating something unique that hasn’t been done before, moving flower heads with sound within a nature tech theme.
+For visual sound I took my own experience of what flowers sound like through their flow and peaceful energy, mimicking letting go and the beauty of it all.
 
-Interactivity wise, the flowers sway when you move the head around 
+My objective as outlined in my presentation for the project was creating something unique that has not been done before, moving flower heads with sound within a nature tech theme. Clarifying what I said above.
+
+Interactivity wise, the flowers sway in the wind and when you press on the flower head. As a result creating a cohesive artwork that I am proud of.
 
 
 Inspiration For My Project:
 -Stardew Valley, Landscape
+https://stardewvalleywiki.com/Farm_Maps 
 -Saatchi Gallery Flower Artwork
+https://calendargirl.blog/2025/04/26/a-review-of-saatchi-gallerys-flowers/ 
 -Following natural systems
+https://www.jstor.org/stable/2481128?seq=1
 
 GITHUB Repository Links Related To My Project:
 
