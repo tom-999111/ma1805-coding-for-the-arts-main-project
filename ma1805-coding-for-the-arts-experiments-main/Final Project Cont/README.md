@@ -31,10 +31,13 @@ Interactivity wise, the flowers sway in the wind and when you press on the flowe
 
 
 Inspiration For My Project:
+
 -Stardew Valley, Landscape
-https://stardewvalleywiki.com/Farm_Maps 
+https://stardewvalleywiki.com/Farm_Maps
+
 -Saatchi Gallery Flower Artwork
 https://calendargirl.blog/2025/04/26/a-review-of-saatchi-gallerys-flowers/ 
+
 -Following natural systems
 https://www.jstor.org/stable/2481128?seq=1
 
