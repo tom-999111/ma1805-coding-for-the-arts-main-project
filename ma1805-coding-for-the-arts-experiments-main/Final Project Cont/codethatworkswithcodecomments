@@ -15,7 +15,7 @@ function draw() {
 }
   
   if (falling) {
-    petalDrop += 1.5;
+    petalDrop += 9;
   }
   
   //Flower stem with rounded corners.
