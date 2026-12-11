@@ -36,6 +36,14 @@ Inspiration For My Project:
 
 -Following natural systems https://www.jstor.org/stable/2481128?seq=1
 
+Research Websites:
+
+-Onclick Command
+
+
+-Mouse Clicked
+https://p5js.org/reference/p5/mouseClicked/ 
+
 GITHUB Repository Links Related To My Project:
 
 -https://tom-999111.github.io/ma1805-coding-for-the-arts-experiments/Final-Project-Cont
