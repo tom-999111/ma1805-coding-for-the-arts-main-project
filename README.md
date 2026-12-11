@@ -41,8 +41,7 @@ Research Websites:
 -Onclick Command
 
 
--Mouse Clicked
-https://p5js.org/reference/p5/mouseClicked/ 
+-Mouse Clicked https://p5js.org/reference/p5/mouseClicked/ 
 
 GITHUB Repository Links Related To My Project:
 
