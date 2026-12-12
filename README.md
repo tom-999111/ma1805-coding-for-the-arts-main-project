@@ -1,6 +1,6 @@
 README - Project Overview
 
-My Inspiration, Issues I Encountered:
+My Inspiration, Developed Ideas:
 
 
 
