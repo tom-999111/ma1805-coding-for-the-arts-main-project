@@ -1,6 +1,8 @@
 README - Project Overview
 
-What Went Wrong, What I Have Completed: During my project I decided I want to display how through natural beauty occurrence and symbolism that nothing lasts forever, in this instance the beauty of petals dying and decaying.
+What Went Wrong, What I Have Completed: 
+
+During my project I decided I want to display how through natural beauty occurrence and symbolism that nothing lasts forever, in this instance the beauty of petals dying and decaying.
 
 Overtime I had to rotate every petal individually, which took it's time creating a full, presentable and identifiable look of a flower. I did enjoy this as I knew it would be very satisfactory when I had completed this, and it really was.
 
@@ -18,6 +20,8 @@ I believe that my project is very functional and isn't too complicated for the u
 
 My Inspiration, Issues I Encountered:
 
+
+
 I chose inspiration from when I visited the Saatchi Gallery in May 2025, this is because it was a specialist exhibition based on all types of flower artwork, which I want to produce within my artwork for petal fall. This helped me clarify to you how I wanted it to look similarly otherwise it would be based off of my own look which it is mainly anyway.
 
 For Stardew Valley I followed the nature biome of the nature tech theme, that I am following to display natural earth elements I want to include, to make it less abstract but have a nice balance from the uniqueness and realism.
@@ -30,6 +34,7 @@ Interactivity wise, the flowers sway in the wind and when you press on the flowe
 
 Inspiration For My Project:
 
+
 -Stardew Valley, Landscape https://stardewvalleywiki.com/Farm_Maps
 
 -Saatchi Gallery Flower Artwork https://calendargirl.blog/2025/04/26/a-review-of-saatchi-gallerys-flowers/
@@ -38,12 +43,14 @@ Inspiration For My Project:
 
 Research Websites:
 
+
 -Onclick Command
 
 
 -Mouse Clicked https://p5js.org/reference/p5/mouseClicked/ 
 
 GITHUB Repository Links Related To My Project:
+
 
 -https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/
 -https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/workingversionindividualpetals2
