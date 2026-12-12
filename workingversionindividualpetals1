@@ -1,0 +1,184 @@
+let falling = false;
+let clickFrame = 0;
+let petalDrops = [];
+let petalSpeeds = [];
+let petalDelays = [];
+
+function setup() {
+  createCanvas(900, 900);
+  angleMode(DEGREES);
+  background(0, 128, 0);
+
+  let totalPetals = 23;
+  for (let i = 0; i < totalPetals; i++) {
+    petalDrops[i] = 0;
+    petalSpeeds[i] = random(6, 12);
+    petalDelays[i] = i * 4;
+  }
+}
+
+function draw() {
+  background(0, 128, 0);
+
+  //Speed and duration of how the petals will fall.
+  if (falling) {
+    for (let i = 0; i < petalDrops.length; i++) {
+      if (frameCount - clickFrame >= petalDelays[i]) {
+        petalDrops[i] += petalSpeeds[i];
+      }
+    }
+  }
+
+  //Flower stem with rounded corners.
+  fill(0, 128, 0);
+  rect(width / 2, height / 2, 500, 100, 200);
+
+  //All of the below ellipses are my petals and the fill is so they are white.
+  fill(255, 255, 255);
+
+  push();
+  translate(0, petalDrops[0]);
+  ellipse(530, 290, 80, 40);
+  pop();
+
+  push();
+  translate(0, petalDrops[1]);
+  ellipse(452, 496, 80, 40);
+  pop();
+
+  push();
+  translate(0, petalDrops[2]);
+  ellipse(420, 490, 80, 40);
+  pop();
+
+  push();
+  translate(0, petalDrops[3]);
+  rotate(0);
+  ellipse(390, 480, 80, 40);
+  pop();
+
+  push();
+  translate(0, petalDrops[4]);
+  ellipse(370, 453, 80, 40);
+  pop();
+
+  push();
+  translate(0, petalDrops[5]);
+  rotate(0);
+  ellipse(480, 290, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[6]);
+  rotate(2);
+  ellipse(460, 270, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[7]);
+  rotate(4);
+  ellipse(440, 250, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[8]);
+  rotate(6);
+  ellipse(430, 260, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[9]);
+  rotate(8);
+  ellipse(430, 270, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[10]);
+  rotate(10);
+  ellipse(430, 280, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[11]);
+  rotate(12);
+  ellipse(430, 300, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[12]);
+  rotate(14);
+  ellipse(440, 320, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[13]);
+  rotate(14);
+  ellipse(620, 170, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[14]);
+  rotate(14);
+  ellipse(650, 190, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[15]);
+  rotate(16);
+  ellipse(680, 200, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[16]);
+  rotate(18);
+  ellipse(690, 200, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[17]);
+  rotate(20);
+  ellipse(700, 200, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[18]);
+  rotate(22);
+  ellipse(700, 200, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[19]);
+  rotate(24);
+  ellipse(700, 200, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[20]);
+  rotate(26);
+  ellipse(700, 200, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[21]);
+  rotate(28);
+  ellipse(700, 200, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[22]);
+  rotate(28);
+  ellipse(700, 200, 80, 50);
+  pop();
+
+  //This circle is the center yellow of the flower, which is why the fill is seperate.
+  fill(255, 255, 0);
+  circle(468, 389, 199);
+
+  describe('A flower with petals that fall downward when the canvas is clicked.');
+}
+
+//Mouse click event leading to petal(s) falling.
+function mouseClicked() {
+  falling = true;
+  clickFrame = frameCount;
+}
