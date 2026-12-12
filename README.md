@@ -32,7 +32,7 @@ From a technical point of view I have used two shape commands and multiple petal
 
 I believe that my project is very functional and isn't too complicated for the user which no one ever wants when they are using or have bought an interactive project for themselves. It isn't too basic that it is boring, but it is in my opinion less is more within the concept of my nature-tech.
 
-As a finishing touch I decided to flip the stem around and place the petals strategically to form a distress and blown look to emphasis my theme further.
+As a finishing touch I decided to flip the stem around, add petals that are in the process of falling off and place the petals strategically to form a distress and blown look to emphasis my theme further.
 
 
 Inspiration For My Project:
