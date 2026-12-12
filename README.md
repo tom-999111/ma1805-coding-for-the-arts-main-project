@@ -1,5 +1,18 @@
 README - Project Overview
 
+My Inspiration, Issues I Encountered:
+
+
+
+I chose inspiration from when I visited the Saatchi Gallery in May 2025, this is because it was a specialist exhibition based on all types of flower artwork, which I want to produce within my artwork for petal fall. This helped me clarify to you how I wanted it to look similarly otherwise it would be based off of my own look which it is mainly anyway.
+
+For Stardew Valley I followed the nature biome of the nature tech theme, that I am following to display natural earth elements I want to include, to make it less abstract but have a nice balance from the uniqueness and realism.
+
+For visual sound I took my own experience of what flowers sound like through their flow and peaceful energy, mimicking letting go and the beauty of it all.
+
+My objective as outlined in my presentation for the project was creating something unique that has not been done before, moving flower heads with sound within a nature tech theme. Clarifying what I said above.
+
+Interactivity wise, the flowers sway in the wind and when you press on the flower head. As a result creating a cohesive artwork that I am proud of.
 
 What Went Wrong, What I Have Completed: 
 
@@ -21,20 +34,6 @@ I believe that my project is very functional and isn't too complicated for the u
 
 As a finishing touch I decided to flip the stem around and place the petals strategically to form a distress and blown look to emphasis my theme further.
 
-
-My Inspiration, Issues I Encountered:
-
-
-
-I chose inspiration from when I visited the Saatchi Gallery in May 2025, this is because it was a specialist exhibition based on all types of flower artwork, which I want to produce within my artwork for petal fall. This helped me clarify to you how I wanted it to look similarly otherwise it would be based off of my own look which it is mainly anyway.
-
-For Stardew Valley I followed the nature biome of the nature tech theme, that I am following to display natural earth elements I want to include, to make it less abstract but have a nice balance from the uniqueness and realism.
-
-For visual sound I took my own experience of what flowers sound like through their flow and peaceful energy, mimicking letting go and the beauty of it all.
-
-My objective as outlined in my presentation for the project was creating something unique that has not been done before, moving flower heads with sound within a nature tech theme. Clarifying what I said above.
-
-Interactivity wise, the flowers sway in the wind and when you press on the flower head. As a result creating a cohesive artwork that I am proud of.
 
 Inspiration For My Project:
 
