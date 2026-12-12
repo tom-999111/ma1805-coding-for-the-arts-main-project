@@ -1,5 +1,6 @@
 README - Project Overview
 
+
 What Went Wrong, What I Have Completed: 
 
 During my project I decided I want to display how through natural beauty occurrence and symbolism that nothing lasts forever, in this instance the beauty of petals dying and decaying.
@@ -17,6 +18,9 @@ Therefore, I believe my project represents all of these aspects of religion and 
 From a technical point of view I have used two shape commands and multiple petals to show the individual rather than bulk presentation, of the rotation that was necessary for the project. Thus, reflecting my time and effort put into the different aspects I wanted to execute.
 
 I believe that my project is very functional and isn't too complicated for the user which no one ever wants when they are using or have bought an interactive project for themselves. It isn't too basic that it is boring, but it is in my opinion less is more within the concept of my nature-tech.
+
+As a finishing touch I decided to flip the stem around and place the petals strategically to form a distress and blown look to emphasis my theme further.
+
 
 My Inspiration, Issues I Encountered:
 
