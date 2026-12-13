@@ -16,6 +16,7 @@ Interactivity wise, the flowers sway in the wind and when you press on the flowe
 
 What Went Wrong, What I Have Completed: 
 
+
 During my project I decided I want to display how through natural beauty occurrence and symbolism that nothing lasts forever, in this instance the beauty of petals dying and decaying.
 
 Overtime I had to rotate every petal individually, which took it's time creating a full, presentable and identifiable look of a flower. I did enjoy this as I knew it would be very satisfactory when I had completed this, and it really was.
@@ -34,6 +35,8 @@ I believe that my project is very functional and isn't too complicated for the u
 
 As a finishing touch I decided to flip the stem around, add petals that are in the process of falling off and place the petals strategically to form a distress and blown look to emphasis my theme further.
 
+I changed my mind again. As the flowers on the bottom added clouds, sun made it a look a lot more full as before it was just two flowers with petals on  a green background on hanging on the side which I do believe it makes it look more dramatic but this way I added more elements for realism which I didn't necessarily think I would go for as I was going for abstract but I think I had a mix of both with the sunflowers pulling from Van Gogh and a wholesome sunflower field vision and collection.
+
 
 Inspiration For My Project:
 
@@ -44,6 +47,8 @@ Inspiration For My Project:
 
 -Following natural systems https://www.jstor.org/stable/2481128?seq=1
 
+-Van Gogh's Sunflower https://www.vangoghmuseum.nl/en/collection/s0031v1962?googsrc=ai-uk
+
 Research Websites:
 
 
@@ -52,15 +57,36 @@ Research Websites:
 
 -Mouse Clicked https://p5js.org/reference/p5/mouseClicked/ 
 
+need more...
+
 GITHUB Repository Links Related To My Project:
 
 
 -https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/
 
 
--https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/p5.js Petals/p5.js
+-https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/MA1805 Final Project (1)
+
+-https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/MA1805 Final Project (2)
+
+-https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/MA1805 Final Project (3)
+
+-https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/MA1805 Final Project (4)
+
+-https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/MA1805 Final Project (5)
+
+-https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/MA1805 Final Project (6)
+
+-https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/MA1805 Final Project (7)
+
+-https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/MA1805 Final Project (8)
+
+-https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/MA1805 Final Project (9)
+
+
+-https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/MA1805 Final Project (10)
+
 
 GITHUB
-
 
 I changed my mind again. As the flowers on the bottom added clouds, sun made it a look a lot more full as before it was just two flowers with petals on  a green background on hanging on the side which I do believe it makes it look more dramatic but this way I added more elements for realism which I didn't necessarily think I would go for as I was going for abstract but I think I had a mix of both with the sunflowers pulling from Van Gogh and a wholesome sunflower field vision and collection.
