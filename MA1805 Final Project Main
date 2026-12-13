@@ -9,6 +9,7 @@ function setup() {
   angleMode(DEGREES);
   background(0, 128, 0);
 
+  // Petal Settings For Movement
   let totalPetals = 23;
   for (let i = 0; i < totalPetals; i++) {
     petalDrops[i] = 0;
@@ -24,6 +25,7 @@ function draw() {
   rect(0,700,900,900)
 
   //Speed and duration of how the petals will fall.
+  
   if (falling) {
     for (let i = 0; i < petalDrops.length; i++) {
       if (frameCount - clickFrame >= petalDelays[i]) {
@@ -33,12 +35,15 @@ function draw() {
   }
 
   //Flower stem with rounded corners.
+  
   fill(0, 128, 0);
 
 push();
 translate(650, 0); // Shift right by the canvas width (usually 400)
 rotate(90);        // Rotate 90 degrees clockwise
 
+// Stems that are made out of rectangles.
+  
   rect(width * 0.25, height / 2 - 600, 800, 80, 40);
 
  
@@ -56,7 +61,7 @@ rect(width / 2, height / 7, 600, 36, 18);
 fill(95, 158, 160)
   rect(1,0,900,400)
 
-  // Clouds 
+  // Merged circles for my clouds.
  fill(240, 255, 255)
   circle(240, 150,100)
    circle(300,150,100)
@@ -75,7 +80,8 @@ fill(95, 158, 160)
   circle(1,1,200)
 
   fill(0,128,0)
-  // LEAVES
+  
+  // Main Leaves for Middle Flower
 
   push();
   translate(0, petalDrops[0]);
@@ -94,7 +100,7 @@ fill(95, 158, 160)
   pop();
 
   
-  // THIRD FLOWER LEAVES  === HOW DOES THIS NOT WORK AHHHH
+  // Far Right Flower Main Leaves
 
     fill(0,128,0) 
   
@@ -115,7 +121,7 @@ fill(95, 158, 160)
   pop();
   
 
- // -----------------
+ // Leaves for first, flower on left and the accent flowers.
 
      push();
   translate(0, petalDrops[0]);
@@ -152,7 +158,7 @@ fill(95, 158, 160)
   pop();
 
 
-  // ------------ third petals fill MIDDLE FLOWER
+  // Middle flower fill accents colour leaves.
 
     push();
   translate(0, petalDrops[0]);
@@ -170,7 +176,7 @@ fill(95, 158, 160)
   ellipse(450, 600, 90, 29);
   pop();
 
-  // INNER LEAVES 
+  // Flower Accents for the flower on the right. 
 
     push();
   translate(0, petalDrops[0]);
@@ -187,13 +193,14 @@ fill(95, 158, 160)
   translate(0, petalDrops[0]);
   ellipse(830, 700, 90, 29);
   pop();
-  
-  //PETALS
+
 
   //All of the below ellipses are my petals and the fill is so they are white.
+
+  
   fill(255,219,2);
 
-  // NEW FLOWER ON RIGHT
+  // The ellipses for the flower on the right.
 
   push();
   translate(0, petalDrops[0]);
@@ -213,7 +220,7 @@ fill(95, 158, 160)
   push();
   translate(0, petalDrops[3]);
   rotate(0);
-  ellipse(650, 325, 80, 40); // mY LAST ONE CURRENTLY
+  ellipse(650, 325, 80, 40); 
   pop();
 
   push();
@@ -272,7 +279,7 @@ push();
     push();
   translate(0, petalDrops[8]);
   rotate(6);
-  ellipse(870, 180, 80, 50); // ___________________
+  ellipse(870, 180, 80, 50); 
   pop();
 
   push();
@@ -327,7 +334,7 @@ push();
   pop();
 
   
-  // ----------------- far left
+  // Ellipses for the first, far left flower.
 
  push();
   translate(0, petalDrops[0]);
@@ -347,7 +354,7 @@ push();
   push();
   translate(0, petalDrops[3]);
   rotate(0);
-  ellipse(52, 380, 80, 40); // mY LAST ONE CURRENTLY
+  ellipse(52, 380, 80, 40);
   pop();
 
   push();
@@ -464,7 +471,7 @@ push();
   pop();
 
 
-// ________________________________________________________________________________ middle
+// Ellipses for the middle flower.
 
   
   push();
@@ -601,7 +608,7 @@ push();
   ellipse(700, 200, 80, 50);
   pop();
 
-  // ===============
+  // Ellipses that represent the first left flower that have fallen off.
 
 
   push();
@@ -690,6 +697,7 @@ push();
 
 
   //This circle is the center yellow of the flower, which is why the fill is seperate.
+  
   fill(255,202,101); 
   circle(468, 389, 199);
    
@@ -697,6 +705,9 @@ push();
 
   circle(150, 389, 199);
       240,222,158
+
+  //Brown centre for the flower heads.
+  
   fill(88, 61, 67 )
  circle(468, 389, 150);
     circle(750, 300, 150);
@@ -706,11 +717,13 @@ push();
 }
 
 //Mouse click event leading to petal(s) falling.
+
 function mouseClicked() {
   falling = true;
   clickFrame = frameCount;
 }
 
+//Velocity for falling and placement.
 class Petal {
   constructor(x, y, w, h, rot) {
     this.x = x;
@@ -723,6 +736,7 @@ class Petal {
     this.falling = false; // whether this petal has been clicked yet
     this.settled = false; // whether this petal has landed on the bottom
   }
+
 
   checkClick(mx, my) {
     // Check whether the click coordinates land inside this petal's bounding box
