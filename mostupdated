@@ -32,6 +32,8 @@ function draw() {
   //Flower stem with rounded corners.
   fill(0, 128, 0);
   rect(width / 2, height / 2, 500, 100, 200);
+    rect(width / 2, height / 7, 700, 100, 200);
+     rect(width / 1, height / 6, 700, 100, 200);
 
   //All of the below ellipses are my petals and the fill is so they are white.
   fill(255, 255, 255);
