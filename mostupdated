@@ -263,6 +263,7 @@ function draw() {
   //This circle is the center yellow of the flower, which is why the fill is seperate.
   fill(247, 230, 35);
   circle(468, 389, 199);
+  circle(468, 115, 199);
 
 
   describe('A flower with petals that fall downward when the canvas is clicked.');
