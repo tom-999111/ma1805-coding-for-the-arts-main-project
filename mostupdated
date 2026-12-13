@@ -34,10 +34,153 @@ function draw() {
   rect(width / 2, height / 2, 500, 100, 200);
     rect(width / 2, height / 7, 700, 100, 200);
      rect(width / 1, height / 6, 700, 100, 200);
+       rect(width / 1, height *1, 700, 100, 200);
 
   //All of the below ellipses are my petals and the fill is so they are white.
   fill(255, 255, 255);
 
+
+push();
+  translate(0, petalDrops[0]);
+  ellipse(430, 190, 80, 40);
+  pop();
+
+  push();
+  translate(0, petalDrops[1]);
+  ellipse(452, 196, 80, 40);
+  pop();
+
+  push();
+  translate(0, petalDrops[2]);
+  ellipse(420, 490, 80, 40);  // Not working
+  pop();
+
+  push();
+  translate(0, petalDrops[3]);
+  rotate(0);
+  ellipse(390, 180, 80, 40); // Best one
+  pop();
+
+  push();
+  translate(0, petalDrops[4]);
+  ellipse(370, 153, 80, 40);
+  pop();
+
+  push();
+  translate(0, petalDrops[5]);
+  rotate(0); 
+  ellipse(480, 190, 80, 50); // Only just visible
+  pop();
+
+  push();
+  translate(0, petalDrops[6]);
+  rotate(2);
+  ellipse(460, 270, 80, 50); // Not visile
+  pop();
+
+  push();
+  translate(0, petalDrops[7]);
+  rotate(4);
+  ellipse(440, 150, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[8]);
+  rotate(6);
+  ellipse(560, 120, 80, 50); // First one that points out of the bottom
+  pop();
+
+  push();
+  translate(0, petalDrops[9]);
+  rotate(8);
+  ellipse(600, 70, 80, 50); // One after it
+  pop();
+
+  push();
+  translate(0, petalDrops[10]);
+  rotate(10);
+  ellipse(600, 10, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[11]);
+  rotate(12);
+  ellipse(380, 40, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[12]);
+  rotate(14);
+  ellipse(390, 5, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[13]);
+  rotate(14);
+  ellipse(620, 170, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[14]);
+  rotate(14);
+  ellipse(650, 190, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[15]);
+  rotate(16);
+  ellipse(680, 200, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[16]);
+  rotate(18);
+  ellipse(690, 200, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[17]);
+  rotate(20);
+  ellipse(700, 200, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[18]);
+  rotate(22);
+  ellipse(700, 200, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[19]);
+  rotate(24);
+  ellipse(700, 200, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[20]);
+  rotate(26);
+  ellipse(700, 200, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[21]);
+  rotate(28);
+  ellipse(700, 200, 80, 50);
+  pop();
+
+  push();
+  translate(0, petalDrops[22]);
+  rotate(28);
+  ellipse(700, 200, 80, 50);
+  pop();
+
+
+
+
+
+// ________________________________________________________________________________
+
+  
   push();
   translate(0, petalDrops[0]);
   ellipse(530, 290, 80, 40);
@@ -263,7 +406,7 @@ function draw() {
   //This circle is the center yellow of the flower, which is why the fill is seperate.
   fill(247, 230, 35);
   circle(468, 389, 199);
-  circle(468, 115, 199);
+  circle(468, 100, 199);
 
 
   describe('A flower with petals that fall downward when the canvas is clicked.');
