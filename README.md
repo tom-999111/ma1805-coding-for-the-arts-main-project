@@ -62,4 +62,5 @@ GITHUB Repository Links Related To My Project:
 
 GITHUB
 
-Stem along so more dramatic, petals spaced out so look wind rushed
+
+I changed my mind again. As the flowers on the bottom added clouds, sun made it a look a lot more full as before it was just two flowers with petals on  a green background on hanging on the side which I do believe it makes it look more dramatic but this way I added more elements for realism which I didn't necessarily think I would go for as I was going for abstract but I think I had a mix of both with the sunflowers pulling from Van Gogh and a wholesome sunflower field vision and collection.
