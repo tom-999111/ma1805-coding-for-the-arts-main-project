@@ -36,6 +36,9 @@ As a finishing touch I decided to flip the stem around, add petals that are in t
 
 I changed my mind again. As the code shows, flowers have moved to the bottom so I could add clouds and a sun, making it look a lot more full as before it was just two flowers with petals on a green background hanging on the side. However, I do believe it makes it look more dramatic, but this way I added more elements for realism, which I didn't necessarily think I would go for as my priority was for abstract, but I had a mix of both with the sunflowers pulling from Van Gogh, and a wholesome sunflower field vision and collection.
 
+Google Slides Presentation:
+
+-https://docs.google.com/presentation/d/1Hk4Jog0wW549JdTlGDKMGPJlBHBodQTjAs_OUmbYz1Q/edit?usp=sharing
 
 Inspiration For My Project:
 
