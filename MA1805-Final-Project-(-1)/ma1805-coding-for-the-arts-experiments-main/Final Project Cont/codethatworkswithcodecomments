@@ -1,0 +1,100 @@
+let falling = false;
+let petalDrop = 0;
+
+function setup() {
+  createCanvas(900, 900);
+  angleMode(DEGREES);
+  background(0, 128, 0);
+}
+
+function draw() {
+  background(0, 128, 0);
+
+  function mouseClicked() {
+  // Code to run.
+}
+  
+  if (falling) {
+    petalDrop += 9;
+  }
+  
+  //Flower stem with rounded corners.
+fill(0,128,0)
+  rect(width / 2, height / 2, 500, 100, 200);
+
+   //All of the below ellipses are my petals and the fill is so they are white.
+  push();
+  translate(0, petalDrop);
+
+ fill(255,255,255)
+  ellipse(530, 290, 80, 40);
+  ellipse(452, 496, 80, 40);
+  ellipse(420, 490, 80, 40);
+  rotate(0);
+  ellipse(390, 480, 80, 40);
+  ellipse(370, 453, 80, 40);
+
+  rotate(0);
+  ellipse(480, 290, 80, 50);
+
+  rotate(2);
+  ellipse(460, 270, 80, 50);
+
+  rotate(2);
+  ellipse(440, 250, 80, 50);
+
+  rotate(2);
+  ellipse(430, 260, 80, 50);
+
+  rotate(2);
+  ellipse(430, 270, 80, 50);
+
+  rotate(2);
+  ellipse(430, 280, 80, 50);
+
+  rotate(2);
+  ellipse(430, 300, 80, 50);
+
+  rotate(2);
+  ellipse(440, 320, 80, 50);
+
+  ellipse(620, 170, 80, 50);
+  rotate(0);
+
+  ellipse(650, 190, 80, 50);
+  rotate(2);
+
+  ellipse(680, 200, 80, 50);
+  rotate(2);
+
+  ellipse(690, 200, 80, 50);
+  rotate(2);
+
+  ellipse(700, 200, 80, 50);
+  rotate(2);
+
+  ellipse(700, 200, 80, 50);
+  rotate(2);
+
+  ellipse(700, 200, 80, 50);
+  rotate(2);
+
+  ellipse(700, 200, 80, 50);
+  rotate(2);
+
+  ellipse(700, 200, 80, 50);
+  ellipse(700, 200, 80, 50);
+  rotate(0);
+  pop();
+
+  //This circle is the center yellow of the flower, which is why the fill is seperate.
+  fill(255, 255, 0);
+  circle(468, 389, 199);
+
+  describe('A flower with petals that fall downward when the canvas is clicked.');
+}
+
+//Mouse click event so petal falls.
+function mouseClicked() {
+  falling = true;
+}
