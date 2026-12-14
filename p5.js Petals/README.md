@@ -68,7 +68,7 @@ GITHUB Repository Links Related To My Project:
 
 -https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/MA1805-Final-Project-(6)
 
--https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/MA1805-Final Project-(7)
+-https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/MA1805-Final-Project-(7)
 
 -https://tom-999111.github.io/ma1805-coding-for-the-arts-main-project/MA1805-Final-Project-(8)
 
